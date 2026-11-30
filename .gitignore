@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Experiment outputs
+wandb/
+results/
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
